@@ -24,7 +24,7 @@ The Library Book Borrowing Log is a Laravel-based web application designed to ma
 ## Group Members
 - Rhian Louise Mamayabay
 - Althea Marie Nunez
-- Charlie Andre Reyes
+- Charles Andre Reyes
 
 ## Installation and Setup
 
