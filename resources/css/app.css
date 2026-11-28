@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0fdf4;
+    color: #1f2937;
+}
+
+.navbar-green {
+    background-color: #14532d;
+}
+
+.btn-green {
+    background-color: #15803d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-green:hover {
+    background-color: #166534;
+    color: white;
+}
+
+.card-green {
+    background-color: white;
+    border: 1px solid #dcfce7;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(20, 83, 45, 0.05);
+}
+
+.table-green thead {
+    background-color: #dcfce7;
+    color: #14532d;
+}
+
+.badge-borrowed {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-overdue {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-returned {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.2rem rgba(22, 163, 74, 0.15);
+}
+
+.page-title {
+    color: #14532d;
+    font-weight: 700;
+}
