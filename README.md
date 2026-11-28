@@ -1,11 +1,4 @@
-<div align="center">
-    <a href="https://php.net">
-        <img
-            alt="PHP"
-            src="https://www.php.net/images/logos/new-php-logo.svg"
-            width="150">
-    </a>
-</div>
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 # Library Book Borrowing Log
 
@@ -91,23 +84,26 @@ The Library Book Borrowing Log is a Laravel-based web application designed to ma
 
 ## Screenshots
 
+
+## Screenshots
+
 ### 1. Book Collection
-![Book Collection](Screenshoots/Day 1.png)
+![Book Collection](<Screenshoots/Day 1.png>)
 
 ### 2. Add Book
-![Add Book](Screenshoots/Screenshot (634).png)
+![Add Book](<Screenshoots/Screenshot (634).png>)
 
 ### 3. Edit Book
-![Edit Book](Screenshoots/Screenshot (635).png)
+![Edit Book](<Screenshoots/Screenshot (635).png>)
 
 ### 4. Book Details
-![Book Details](Screenshoots/Screenshot (636).png)
+![Book Details](<Screenshoots/Screenshot (636).png>)
 
 ### 5. Borrow a Book
-![Borrow a Book](Screenshoots/Screenshot (637).png)
+![Borrow a Book](<Screenshoots/Screenshot (637).png>)
 
 ### 6. Borrowing Log
-![Borrowing Log](Screenshoots/Screenshot (638).png)
+![Borrowing Log](<Screenshoots/Screenshot (638).png>)
 
 ### 7. Overdue Records
-![Overdue Records](Screenshoots/Screenshot (639).png)
+![Overdue Records](<Screenshoots/Screenshot (639).png>)
